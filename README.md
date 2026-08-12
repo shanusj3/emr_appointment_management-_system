@@ -69,3 +69,5 @@ UPLOAD_DIR=uploads
 ## Known Limitations & Future Improvements
 - WebSockets (Socket.io) can be integrated to provide live, real-time updates on the scheduler grid across all receptionist screens.
 - Additional notification modules (Email/SMS) could be added to the appointment creation pipeline.
+
+<!-- ############### -->
