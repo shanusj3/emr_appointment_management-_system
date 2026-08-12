@@ -58,7 +58,7 @@ const AppointmentSchema = new mongoose_1.Schema({
 // Concurrency handling: Prevent double booking by unique index on doctor, date, and time
 // This satisfies the "If two users attempt to book the same slot simultaneously, only one booking should succeed" requirement
 // by throwing a MongoDB duplicate key error (code 11000) on concurrent inserts.
-AppointmentSchema.index({ doctorId: 1, date: 1, time: 1 }, { unique: true });
+AppointmentSchema.index({ doctorId: 1, date: 1, time: 1 }, { unique: true, partialFilterExpression: { status: { $ne: 'Cancelled' } } });
 // Performance indexes: avoid full collection scans on common filter combinations
 AppointmentSchema.index({ date: 1, status: 1 }); // list by date + status filter
 AppointmentSchema.index({ doctorId: 1, date: 1, status: 1 }); // doctor's daily schedule view
