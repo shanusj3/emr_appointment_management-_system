@@ -1,0 +1,66 @@
+[INFO] 2026-08-07T17:14:07.490Z: Server started and listening on http://0.0.0.0:3000 
+[INFO] 2026-08-07T17:14:07.493Z: API Base URL: http://0.0.0.0:3000/api/v1 
+[INFO] 2026-08-07T17:14:09.463Z: Connected to MongoDB successfully 
+[INFO] 2026-08-07T17:14:10.542Z: Admin user already exists: admin@emr.com 
+[WARN] 2026-08-07T17:38:52.236Z: Handled AppError [401]: Access token is missing 
+[WARN] 2026-08-07T17:38:52.256Z: Handled AppError [401]: Access token is missing 
+[WARN] 2026-08-07T17:39:00.045Z: Handled AppError [401]: Invalid email or password 
+[ERROR] 2026-08-07T17:54:15.895Z: Unhandled Internal Server Error MongoNetworkError: read ECONNRESET
+    at Connection.onSocketError (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connection.ts:310:18)
+    at TLSSocket.emit (node:events:520:35)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:28.158Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:28.505Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:29.676Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:29.787Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:34.968Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:35.927Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[ERROR] 2026-08-07T18:03:36.049Z: Unhandled Internal Server Error MongoNetworkError: getaddrinfo ENOTFOUND ac-3gefvg5-shard-00-01.jphqq7d.mongodb.net
+    at TLSSocket.<anonymous> (C:\Users\shanu\OneDrive\Desktop\emr_appointment_management _system\emr_appointment_management _system_backend\node_modules\mongodb\src\cmap\connect.ts:430:16)
+    at Object.onceWrapper (node:events:623:26)
+    at TLSSocket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+[INFO] 2026-08-07T18:14:37.231Z: Server started and listening on http://0.0.0.0:3000 
+[INFO] 2026-08-07T18:14:37.234Z: API Base URL: http://0.0.0.0:3000/api/v1 
+[ERROR] 2026-08-07T18:14:37.250Z: MongoDB connection error: Error: querySrv ECONNREFUSED _mongodb._tcp.around32.jphqq7d.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)
